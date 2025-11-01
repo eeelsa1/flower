@@ -1,0 +1,5 @@
+name = "flowersss-static"
+compatibility_date = "2025-05-10"
+
+[assets]
+  directory = "./out"

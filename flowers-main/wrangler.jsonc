@@ -1,0 +1,7 @@
+{
+  "name": "flowersss-static", // 專案名稱，自訂但須唯一
+  "compatibility_date": "2025-05-10", // 鎖定 Worker runtime 版本
+  "assets": {
+    "directory": "./out" // 指向 Next.js 靜態輸出資料夾
+  }
+}
